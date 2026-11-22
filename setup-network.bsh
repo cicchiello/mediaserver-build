@@ -141,7 +141,7 @@ echo "INFO: defined /etc/exports"
 ## Cloudflare setup
 ##
 mkdir -p /home/${username}/bin
-chown ${username}:${username} /home/${usernamme}/bin
+chown ${username}:${username} /home/${username}/bin
 cat "${dir}/bin/cloudflare-update.bsh" | \
     sed "s/CLOUDFLARE_ZONE_ID/${CLOUDFLARE_ZONE_ID}/g" | \
     sed "s/CLOUDFLARE_API_TOKEN/${CLOUDFLARE_API_TOKEN}/g" > \
