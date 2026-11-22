@@ -35,7 +35,7 @@ echo "INFO: apt-get install xterm emacs ntfs-3g nfs-common nfs-kernel-server cur
 apt-get -y install xterm emacs ntfs-3g nfs-common nfs-kernel-server curl apt-transport-https gnupg jq rpi-connect-lite wireguard ssmtp > ${log}
 
 cp ${dir}/imp/ssmtp-example.conf /etc/ssmtp/ssmtp.conf
-chown root:root /etc/ssmtp/ssmtp.conf
+chown root:mail /etc/ssmtp/ssmtp.conf
 chmod 640 /etc/ssmtp/ssmtp.conf
 echo "INFO: /etc/ssmtp/ssmtp.conf installed; edit AuthUser and AuthPass before use"
 
